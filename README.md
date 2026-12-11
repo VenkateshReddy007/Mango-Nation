@@ -124,9 +124,7 @@ The current deployment uses sandbox checkout. Complete Supabase and Razorpay con
 
 ## Brand contact
 
-**Mango Nation**  
-RR Garden, Kondamanallur, Arambakkam  
-[+91 98849 62874](tel:+919884962874)
+**Mango Nation** 
 
 ---
 
